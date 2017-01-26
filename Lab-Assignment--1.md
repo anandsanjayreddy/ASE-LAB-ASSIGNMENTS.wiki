@@ -18,7 +18,7 @@ Analytic Graphs:[GRAPH 1](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/GRAPH 1.JPG)
  
 ANSWER: Wiki page:[WIKI PAGE](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/WIKI.JPG)
 
-**4)Create GitHub Account. Create a repository in remote Github. Clone it to local machine.Create 2 (Source and Documentation) directories in local github.Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.**
+**4) Create GitHub Account. Create a repository in remote Github. Clone it to local machine.Create 2 (Source and Documentation) directories in local github.Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.**
 
 ANSWER: Completed everything.
        
