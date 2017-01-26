@@ -10,7 +10,9 @@ ANSWER: Milestones:[MILESTONES](ASE-LAB-ASSIGNMENTS/Documentation/MILESTONES.JPG
 
         Boards: [BOARDS](ASE-LAB-ASSIGNMENTS/Documentation/BOARD.JPG)
 
-        Analytic graphs: [GRAPH 1](ASE-LAB-ASSIGNMENTS/Documentation/GRAPH 1.JPG) [GRAPH 2](ASE-LAB-ASSIGNMENTS/Documentation/GRAPH 2.JPG) [GRAPH 3](ASE-LAB-ASSIGNMENTS/Documentation/GRAPH 3.JPG)
+        Analytic graphs: [GRAPH 1](ASE-LAB-ASSIGNMENTS/Documentation/GRAPH 1.JPG)
+                         [GRAPH 2](ASE-LAB-ASSIGNMENTS/Documentation/GRAPH 2.JPG) 
+                         [GRAPH 3](ASE-LAB-ASSIGNMENTS/Documentation/GRAPH 3.JPG)
 
         
        
