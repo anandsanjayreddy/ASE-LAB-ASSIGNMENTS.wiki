@@ -5,10 +5,15 @@ ANSWER: UML diagram for chat application is :[UML DIAGRAM](ASE-LAB-ASSIGNMENTS/D
 **2) Create ZenHubTool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.**
 
 ANSWER: Milestones:[MILESTONES](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/MILESTONES.JPG)
+
 Issues:[ISSUES](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/ISSUES.JPG)
+
 Boards:[BOARDS](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/BOARD.JPG)
+
 Analytic Graphs:[GRAPH 1](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/GRAPH 1.JPG) 
+
 [GRAPH 2](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/GRAPH 2.JPG)
+
 [GRAPH 3](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/GRAPH 3.JPG)
 
 **3)Create Wiki page. Create a wiki page for your lab assignment through Github.**
