@@ -6,10 +6,7 @@ ANSWER: UML diagram for chat application is :[UML DIAGRAM](ASE-LAB-ASSIGNMENTS/D
 
 ANSWER: Milestones:[MILESTONES](ASE-LAB-ASSIGNMENTS/Documentation/MILESTONES.JPG)
 
-        Issues:[ISSUES](ASE-LAB-ASSIGNMENTS/Documentation/ISSUES.JPG) 
-
-        Boards:[BOARDS](ASE-LAB-ASSIGNMENTS/Documentation/BOARD.JPG)
-
+       
        
         
        
