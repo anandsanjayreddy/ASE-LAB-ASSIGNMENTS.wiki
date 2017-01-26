@@ -4,19 +4,19 @@ ANSWER: UML diagram for chat application is :[UML DIAGRAM](https://github.com/an
 
 **2) Create ZenHubTool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.**
 
-ANSWER: Milestones:[MILESTONES](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/MILESTONES.JPG)
+ANSWER: Milestones:[MILESTONES](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/DOCUMENTATION%201/MILESTONES.JPG)
 
-Issues:[ISSUES](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/ISSUES.JPG)
+Issues:[ISSUES](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/DOCUMENTATION%201/ISSUES.JPG)
 
-Boards:[BOARDS](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/BOARD.JPG)
+Boards:[BOARDS](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/DOCUMENTATION%201/BOARD.JPG)
 
-Analytic Graphs:[GRAPH 1](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/GRAPH 1.JPG) 
-[GRAPH 2](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/GRAPH 2.JPG)
-[GRAPH 3](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/GRAPH 3.JPG)
+Analytic Graphs:[GRAPH 1](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/DOCUMENTATION%201/GRAPH%201.JPG) 
+[GRAPH 2](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/DOCUMENTATION%201/GRAPH%202.JPG)
+[GRAPH 3](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/DOCUMENTATION%201/GRAPH%203.JPG)
 
 **3)Create Wiki page. Create a wiki page for your lab assignment through Github.**
  
-ANSWER: Wiki page:[WIKI PAGE](ASE-LAB-ASSIGNMENTS/DOCUMENTATION 1/WIKI.JPG)
+ANSWER: [WIKI](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/DOCUMENTATION%201/WIKI.JPG)
 
 **4) Create GitHub Account. Create a repository in remote Github. Clone it to local machine. Create 2(Source and Documentation) directories in local github.Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.**
 
