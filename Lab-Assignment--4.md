@@ -17,25 +17,32 @@ AVD-1 Emulator- Screenshots
 ![invalid](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/InvalidUsername.PNG)
 
 --> Login page after entering username and password.
+
 ![entering details](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/Login1.PNG)
 
 --> After successful login, the application takes user to web service interaction page- Wikipedia.
+
 ![wikipage](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/wikipedia.PNG)
 
 --> Search-1 in Wikipedia about Mark Zuckerberg.
+
 ![mark zuckerberg](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/Mark%20zukherberg.PNG)
 
 --> Search-2 in wikipedia about Kansas City.
+
 ![kansas city](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/search%20page.png)
 
 --> Search result for Kansas City search:: Complete wikipedia description about Kansas City.
+
 ![kansascity](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/kansas%20city.PNG)
 
 --> More detailed wikipedia description of kansas City including Geographic details.
+
 ![geographic ](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/geographic.PNG)
 
 Samsung- SM- J320A- Screenshots.
 --> Wikipedia symbol in my Samsung android phone.
+
 ![wiki app](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/Wikipedia%20app.png)
 
 --> Login Page in android phone.
@@ -47,14 +54,18 @@ Samsung- SM- J320A- Screenshots.
 ![invalid](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/InvalidUsername.PNG)
 
 --> Login Credentials in android phone.
+
 ![logindetails](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/Login1.PNG)
 
 --> After successful login, the application takes user to the interactive web service- Wikipedia.
+
 ![wikipage](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/wikipedia.PNG)
 
 -->Search: 'umkc' in wikipedia mobile android app.
+
 ![serchpage](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/search%20page%201.png)
 
 --> Search result for 'umkc kangaroos' search in wikipedia.
+
 ![serchinfo](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/search%20info.png)
 
