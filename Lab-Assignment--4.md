@@ -9,9 +9,11 @@ AVD-1 Emulator- Screenshots
 ![abdroid page](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/Android.PNG)
 
 --> Login page in the application.
+
 ![login](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/Login.PNG)
 
 --> User entered invalid username or password or forgot entering the password.
+
 ![invalid](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/InvalidUsername.PNG)
 
 --> Login page after entering username and password.
@@ -37,9 +39,11 @@ Samsung- SM- J320A- Screenshots.
 ![wiki app](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/Wikipedia%20app.png)
 
 --> Login Page in android phone.
+
 ![login](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/Login.PNG)
 
 --> Invalid username or password
+
 ![invalid](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%204/Documentation/InvalidUsername.PNG)
 
 --> Login Credentials in android phone.
