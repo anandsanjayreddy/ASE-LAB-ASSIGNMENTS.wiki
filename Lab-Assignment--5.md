@@ -21,7 +21,7 @@ Selecting from gallery
 ![pic](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/profile%20pic.png)
 gallery
 ![gallery](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/gallery.png)
-![pic](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/profile%20pic%202.jpg`)
+![profile pic 3](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/profile%20pic%202.jpg)
 location
 ![profile pic 2](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/location%20pic%202.jpg)
 zoom location
