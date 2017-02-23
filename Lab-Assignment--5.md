@@ -10,15 +10,21 @@ b.Image should be populated by using Camera or Gallery.
 ![gallery](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/profile%20pic.png)
 camera
 ![camera](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/camera.png)
+profile pic
 ![profile pic](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/profile%20pic%201.jpg)
 c.Address should be populated using Location Manager.
 d.After Signup, show an Activity named “Home” which has a Map with Custom Marker (Use the image from Signup form) at current location. 
 ![location pic 1](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/location%20pic%201.jpg)
+zoom location
 ![location pic zoom](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/location%20pic%201%20zoom.jpg)
+Selecting from gallery
 ![pic](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/profile%20pic.png)
+gallery
 ![gallery](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/gallery.png)
 ![pic2](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/profile%20pic%202.jpg`)
+lpcation
 ![profile pic 2](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/location%20pic%202.jpg)
+zoom location
 ![profile pic 2 zoom](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%205/DOCUMENTATION/location%20pic%202%20zoom.jpg)
 
 
