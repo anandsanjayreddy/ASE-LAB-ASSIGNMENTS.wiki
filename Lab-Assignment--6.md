@@ -17,14 +17,19 @@
 
 **Emulator and Design Code**
 ![1](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%206/DOCUMENTATION/wearmain.PNG)
+
 **Android wear Application Icon in Menu Screen**
 ![2](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%206/DOCUMENTATION/wear%20app.png)
+
 **Map with Marker**
 ![3](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%206/DOCUMENTATION/wear%201.png)
+
 **Map with Name Marker**
 ![4](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%206/DOCUMENTATION/wear%20location.png)
+
 **Zoom in Map with Marker**
 ![5](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%206/DOCUMENTATION/wear%20location%20zoom.png)
+
 **Quit Screen on long press**
 ![6](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%206/DOCUMENTATION/wear%20quit.png)
 
