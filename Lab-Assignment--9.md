@@ -1,9 +1,10 @@
-QUESTION
-1. Create a Private REST service that is Mashup of at least two public REST services.
-2. Use this private web service in your web/mobile/hybrid application
-3. Try to use a different web service and create some good use case 
-4. Application should have good UI/UX.
+## QUESTION
+## 1. Create a Private REST service that is Mashup of at least two public REST services.
+## 2. Use this private web service in your web/mobile/hybrid application
+## 3. Try to use a different web service and create some good use case 
+## 4. Application should have good UI/UX.
 
+**ANSWER:**
 --> I have used 2 public rest services:
 
 1)API to validate Phone Number 2)U-Classify
