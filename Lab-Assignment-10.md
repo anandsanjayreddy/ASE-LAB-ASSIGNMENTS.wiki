@@ -52,6 +52,6 @@
 ![AWS REPORT](https://github.com/anandsanjayreddy/ASE-LAB-ASSIGNMENTS/blob/master/LAB%2010/DOCUMENTATION/aws%20final%20report.JPG)
 
 
-**## --> AWS Link:** https://us-west-2.console.aws.amazon.com/elasticbeanstalk/home?region=us-west-2#/environment/dashboard?applicationName=lab10&environmentId=e-7s5wm3ccgy
+**--> AWS Link:** https://us-west-2.console.aws.amazon.com/elasticbeanstalk/home?region=us-west-2#/environment/dashboard?applicationName=lab10&environmentId=e-7s5wm3ccgy
 
-**## --> Environment ID:**e-7s5wm3ccgy,**##  URL:** Sample-env-3.emid5cm2zm.us-west-2.elasticbeanstalk.com 
+** --> Environment ID:**e-7s5wm3ccgy, ** URL:** Sample-env-3.emid5cm2zm.us-west-2.elasticbeanstalk.com 
